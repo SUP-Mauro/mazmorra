@@ -1,6 +1,5 @@
 
-# Juego: Escape de los españoles
-
+# Juego: Escape del inca
 El juego se basa en la epoca de la conquista española, Tu eres Atahualpa fuiste encerrado en una mazmorra y tu misión es escapar de ahi. Tendras que escapar superando obstaculos y tomando decisiones, para poder avisarle a tu ejercito y exterminar a los españoles. 
 ## Autor
 
